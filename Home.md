@@ -6,3 +6,4 @@ Players use a mobile phone or tablet to control a robot arm. Two players challen
 
 The public will use maker-provided tablets (or potentially their own phones/tablets) to remotely control the robot arms. The robot arms are off-the-shelf low-cost units and will be placed a distance away from the players. An additional "how it's made" unit will be displayed for discussion and interactive examination.
 
+![](https://github.com/wmacchi/robotarmsrace/blob/master/docs/IMG_1236_s.JPG)
